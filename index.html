@@ -2,24 +2,94 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ClipSonar — Gaming Highlight Clipping & Publishing Platform</title>
-  <link rel="icon" type="image/png" href="./icon.png">
-<link rel="shortcut icon" type="image/png" href="./icon.png">
-<link rel="apple-touch-icon" href="./icon.png">
+  <link rel="icon" type="image/jpeg" href="icon.jpg">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; color: #1f2937; background: #f9fafb; line-height: 1.6; }
+    header { background: #111827; color: #fff; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font-weight: 700; font-size: 1.25rem; }
+    .brand img { width: 36px; height: 36px; border-radius: 8px; }
+    nav a { color: #d1d5db; text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    .hero { max-width: 960px; margin: 48px auto; padding: 0 24px; text-align: center; }
+    .hero img { width: 88px; height: 88px; border-radius: 18px; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.2rem; margin: 8px 0 12px; color: #111827; }
+    .hero p { font-size: 1.1rem; color: #4b5563; max-width: 680px; margin: 0 auto; }
+    .grid { max-width: 960px; margin: 40px auto; padding: 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; }
+    .card h3 { margin-top: 0; color: #111827; }
+    .section { max-width: 960px; margin: 40px auto; padding: 0 24px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .step { background: #fff; border-left: 4px solid #06b6d4; padding: 16px 20px; border-radius: 8px; border-top: 1px solid #e5e7eb; border-right: 1px solid #e5e7eb; border-bottom: 1px solid #e5e7eb; }
+    footer { background: #111827; color: #9ca3af; text-align: center; padding: 28px 24px; margin-top: 60px; font-size: 0.9rem; }
+    footer a { color: #e5e7eb; text-decoration: none; margin: 0 10px; }
+  </style>
 </head>
-<body style="font-family: sans-serif; max-width: 720px; margin: 40px auto; line-height: 1.6;">
-  <img src="./icon.png" alt="ClipSonar logo" width="32" height="32">
-  <h1>ClipSonar</h1>
-  <p><strong>ClipSonar</strong> is a web-based creator tool that helps gaming content creators format vertical 9:16 highlight clips, generate captions, and publish videos directly to their TikTok accounts.</p>
-  <h2>Key Features</h2>
-  <ul>
-    <li>Automated vertical 9:16 video formatting and subtitle generation</li>
-    <li>Direct publishing to connected creator TikTok accounts via TikTok Content Posting API</li>
-  </ul>
-  <p>
-    <a href="terms.html">Terms of Service</a> |
-    <a href="privacy.html">Privacy Policy</a>
-  </p>
-  <p><small>© 2026 ClipSonar. Official application website hosted at kinght159.github.io/clipsonar.</small></p>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="icon.jpg" alt="ClipSonar logo">
+      <span>ClipSonar</span>
+    </a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="icon.jpg" alt="ClipSonar App Icon">
+    <h1>ClipSonar</h1>
+    <p>A creator publishing platform designed for gaming content creators to transform horizontal gameplay moments into vertical 9:16 short-form videos with burned-in subtitles and publish them directly to TikTok.</p>
+  </section>
+
+  <section id="features" class="grid">
+    <div class="card">
+      <h3>Vertical 9:16 Formatting</h3>
+      <p>Automatically reframes widescreen gaming footage into crisp 1080×1920 vertical videos with blurred background fill ready for TikTok feeds.</p>
+    </div>
+    <div class="card">
+      <h3>Speech-to-Text Subtitles</h3>
+      <p>Generates fast, readable on-screen captions and hook titles to boost viewer retention during the first seconds of every clip.</p>
+    </div>
+    <div class="card">
+      <h3>Direct TikTok Publishing</h3>
+      <p>Connects securely via TikTok Login Kit and publishes approved videos directly to the creator's profile using the TikTok Content Posting API.</p>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="section">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step"><strong>1. Connect Account</strong><br>Sign in and authorize ClipSonar with TikTok Login Kit (basic profile and posting permissions only).</div>
+      <div class="step"><strong>2. Select &amp; Format</strong><br>Choose gameplay highlights, trim to 18–35 seconds, and render vertical 9:16 video with captions.</div>
+      <div class="step"><strong>3. Publish to TikTok</strong><br>Upload directly to your TikTok account via Content Posting API (Direct Post) with custom title and hashtags.</div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="card" style="margin-bottom: 12px;">
+      <strong>Does ClipSonar store my TikTok password?</strong>
+      <p style="margin-bottom: 0;">No. ClipSonar uses official OAuth 2.0 via TikTok Login Kit and never sees or stores your password.</p>
+    </div>
+    <div class="card">
+      <strong>How can I revoke access?</strong>
+      <p style="margin-bottom: 0;">You can disconnect ClipSonar at any time in your TikTok app under <em>Settings → Security → Manage app permissions</em>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 ClipSonar | Support: <a href="mailto:clipsonar.clip@gmail.com">clipsonar.clip@gmail.com</a></p>
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="terms.html">Terms of Service</a> |
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+  </footer>
 </body>
 </html>
